@@ -1,0 +1,1 @@
+LGTM — Looks Garbage To Me: it passes tests the way a screen door passes water, confidently and in production.
